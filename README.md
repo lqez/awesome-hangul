@@ -31,6 +31,7 @@ An awesome list of Hangul/Korean related libraries and modules.
 ### JavaScript
 - [Eomi.js](https://github.com/dragonteros/Eomi.js) - 한국어 용언(동사, 형용사) 활용을 편리하게 구현하는 자바스크립트 라이브러리.
 - [hangul-josa](https://github.com/simnalamburt/npm/tree/master/packages/hangul-josa) - Template 문법으로 편하게 은/는/이/가 처리를 시켜주는, [가볍고 (gzipped<500B)](https://bundlephobia.com/result?p=hangul-josa) 현대적인 라이브러리
+- [hangul-lint](https://github.com/yeogreenji/hangul-lint) - 번역 문자열 검사기. 플레이스홀더 뒤 고정 조사({name}을), 받침과 맞지 않는 조사, 변수 누락, 존댓말·반말 혼용, 자주 틀리는 맞춤법을 찾습니다. 웹·CLI·GitHub Action.
 - [Hangul.js](https://github.com/e-/Hangul.js) - 한글 자음/모음 분리/조합 자바스크립트 라이브러리.
 - [hanspell](https://github.com/9beach/hanspell) - 한글 맞춤법 검사기(다음과 부산대학교 인공지능연구실/나라인포테크의 웹 서비스 이용)
 - [inko](https://github.com/JonJee/inko) - 영타를 한글로, 한타를 영어로 변환해주는 자바스크립트 라이브러리
