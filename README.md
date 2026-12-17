@@ -97,6 +97,7 @@ An awesome list of Hangul/Korean related libraries and modules.
 
 - Web application
   - [HangulAtlasEditor](https://github.com/Creta5164/HangulAtlasEditor) - [BMFont](https://www.angelcode.com/products/bmfont)로 만든 폰트 아틀라스 텍스쳐 시트에 조합형 한글 시트를 합쳐주는 도구입니다.
+  - [korean-romanize](https://korean-romanize.pages.dev/home) - 한글(주소, 지명, 메뉴, 간판 등)을 국어의 로마자 표기법(2000)에 따라 변환하는 무료 웹 API·MCP 서버입니다. 가입 없이 `GET https://korean-romanize.pages.dev/?task=서울` 형태로 호출할 수 있습니다.
 
 ## Datesets
 
